@@ -1,0 +1,19 @@
+{
+  "rows": 17379,
+  "first_date": "2011-01-01",
+  "last_date": "2012-12-31",
+  "years": [
+    2011,
+    2012
+  ],
+  "total_rides": 3292679,
+  "registered_rides": 2672662,
+  "casual_rides": 620017,
+  "weather_counts": {
+    "clear": 11413,
+    "heavy rain or snow": 3,
+    "light rain or snow": 1419,
+    "mist or cloud": 4544
+  },
+  "rows_with_heavy_rain": 3
+}
